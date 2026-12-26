@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#030304" />
+    <meta
+      name="description"
+      content="An animated, sparkling Stargazer lily bouquet made just for you."
+    />
+    <title>A Bouquet Made Just for You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main class="gift" id="gift">
+      <canvas
+        class="bouquet-canvas"
+        id="bouquetCanvas"
+        aria-label="Three-dimensional sparkling bouquet of Stargazer lilies with butterflies"
+      ></canvas>
+
+      <header class="greeting">
+        <p class="greeting-kicker">A little something beautiful</p>
+        <h1>Just For You <span aria-hidden="true">♡</span></h1>
+        <p class="greeting-subtitle">A little bouquet made with love.</p>
+      </header>
+
+      <p class="gesture-hint" id="gestureHint" aria-hidden="true">Move to explore · drag to turn</p>
+      <button class="surprise-button" id="surpriseButton" type="button" aria-controls="messageCard" aria-expanded="false">
+        Open Your Little Surprise <span aria-hidden="true">↗</span>
+      </button>
+
+      <p class="webgl-message" id="webglMessage" role="status" hidden>
+        This bouquet needs WebGL. Try opening the page in an up-to-date browser with hardware acceleration enabled.
+      </p>
+
+      <section
+        class="message-overlay"
+        id="messageOverlay"
+        aria-hidden="true"
+      >
+        <article class="message-card" id="messageCard" role="dialog" aria-modal="true" aria-labelledby="messageTitle">
+          <button class="close-button" id="closeButton" type="button" aria-label="Close personalized message">×</button>
+          <span class="card-star" aria-hidden="true">✦</span>
+          <p class="message-kicker">A note for you</p>
+          <h2 id="messageTitle">You make ordinary moments feel magical.</h2>
+          <p class="personal-message" id="personalMessage">
+            Whenever I think of you, I find a little more warmth in the world.
+            This bouquet is only a small reminder of how deeply you are appreciated,
+            admired, and loved.
+          </p>
+          <p class="message-signoff" id="messageSignoff">With all my love ♡</p>
+          <button class="replay-button" id="replayButton" type="button">
+            <span aria-hidden="true">↻</span> Let the flowers bloom again
+          </button>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
